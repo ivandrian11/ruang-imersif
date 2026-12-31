@@ -1,0 +1,23 @@
+{
+  "durasi": 68,
+  "narasi": [
+    [1.8, "Halo! Aku Eri, sel darah merah. Ayo ikut aku menjelajahi tubuhmu!", 0, 4.84, 1],
+    [8.0, "Kita ada di dalam pembuluh darah, jalan yang dilalui darah ke seluruh tubuh.", 6.64, 10.98, 1],
+    [15.2, "Ini paru-paru! Bola-bola biru itu oksigen, dari udara yang kamu hirup.", 12.72, 16.98, 1],
+    [21.3, "Hap! Aku membawa oksigen. Lihat, warnaku jadi merah cerah!", 18.06, 22.08, 1],
+    [28.0, "Dengar suara itu?", 23.5, 24.28, 0.88],
+    [31.0, "Itu jantung, yang memompa darah tanpa henti.", 25.08, 27.86, 0.95],
+    [39.0, "Katupnya terbuka.", 29.04, 29.78, 0.72],
+    [41.0, "Siap-siap...", 30.44, 30.9, 0.8],
+    [42.7, "meluncur!", 31.48, 32.54, 0.9],
+    [48.2, "Awas, ada kuman! Tenang, sel darah putih menjaga tubuhmu.", 33.9, 38.2, 1],
+    [53.6, "Ayo hitung bersama!", 39.58, 40.36, 1],
+    [55.1, "Satu!", 41.5, 42.34, 1],
+    [56.9, "Dua!", 43.32, 44.02, 1],
+    [58.5, "Tiga!", 45.16, 45.8, 1],
+    [60.1, "Empat!", 46.86, 47.38, 1],
+    [61.7, "Lima!", 48.32, 48.72, 1],
+    [63.0, "Hebat! Makan sehat dan cukup tidur, ya!", 49.68, 51.98, 1]
+  ],
+  "teks": []
+}
